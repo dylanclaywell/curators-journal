@@ -1,6 +1,6 @@
 {
  "id": "hazeel-cult",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/Hazeel_Cult%2FQuick_guide",
  "sections": [
   {
@@ -40,7 +40,7 @@
      "text": "Turn Valve 5 RIGHT"
     },
     {
-     "text": "Enter the Ardougne Sewers east of the clocktower (south of Valve 3) and talk to Clivet",
+     "text": "Enter the Ardougne Sewers east of the clocktower (south of Valve 1) and talk to Clivet",
      "chat": [
       "2. Alright, I've made my decision.",
       "2. I won't help you."
@@ -66,7 +66,7 @@
      "text": "Search the cupboard in the room upstairs east of the staircase to find the evidence."
     },
     {
-     "text": "Enter the Ardougne Sewers east of the clocktower (south of Valve 3) and talk to Clivet to receive a bottle of poison",
+     "text": "Enter the Ardougne Sewers east of the clocktower (south of Valve 1) and talk to Clivet to receive a bottle of poison",
      "chat": [
       "2. Alright, I've made my decision.",
       "1. I'll help you.",

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-09-22",
+  "generatedAt": "2026-12-04",
   "sources": [
     "https://prices.runescape.wiki/api/v1/osrs/mapping (Grand Exchange item mapping)"
   ],
-  "omitted": 4005,
+  "omitted": 4025,
   "items": [
     {
       "id": 2,
@@ -1158,7 +1158,7 @@
     {
       "id": 991,
       "name": "Muddy key",
-      "examine": "It looks like the key to a chest.",
+      "examine": "It looks like the key to a chest (Used to open the muddy chest in the lava maze).",
       "members": false,
       "highalch": 48,
       "lowalch": 32,
@@ -1547,8 +1547,8 @@
     },
     {
       "id": 1283,
-      "name": "Black sword",
-      "examine": "A razor sharp sword.",
+      "name": "Black shortsword",
+      "examine": "A razor sharp shortsword.",
       "members": false,
       "highalch": 374,
       "lowalch": 249,
@@ -1557,8 +1557,8 @@
     },
     {
       "id": 1285,
-      "name": "Mithril sword",
-      "examine": "A razor sharp sword.",
+      "name": "Mithril shortsword",
+      "examine": "A razor sharp shortsword.",
       "members": false,
       "highalch": 507,
       "lowalch": 338,
@@ -1567,8 +1567,8 @@
     },
     {
       "id": 1289,
-      "name": "Rune sword",
-      "examine": "A razor sharp sword.",
+      "name": "Rune shortsword",
+      "examine": "A razor sharp shortsword.",
       "members": false,
       "highalch": 12480,
       "lowalch": 8320,
@@ -4828,7 +4828,7 @@
     {
       "id": 13460,
       "name": "Ensouled scorpion head",
-      "examine": "The creature's soul is still in here.",
+      "examine": "The creature's soul is still in here. I could reanimate it with Basic Reanimation.",
       "members": true,
       "highalch": 148,
       "lowalch": 98,
@@ -5438,7 +5438,7 @@
     {
       "id": 24417,
       "name": "Inquisitor's mace",
-      "examine": "A powerful mace once wielded by the turncloak Justiciar.",
+      "examine": "A powerful mace once wielded by the turncloak justiciar.",
       "members": true,
       "highalch": 3000000,
       "lowalch": 2000000,
@@ -5448,7 +5448,7 @@
     {
       "id": 24419,
       "name": "Inquisitor's great helm",
-      "examine": "The great helmet of the turncloak Justiciar.",
+      "examine": "The great helmet of the turncloak justiciar.",
       "members": true,
       "highalch": 300000,
       "lowalch": 200000,
@@ -5458,7 +5458,7 @@
     {
       "id": 24420,
       "name": "Inquisitor's hauberk",
-      "examine": "The hauberk of the turncloak Justiciar.",
+      "examine": "The hauberk of the turncloak justiciar.",
       "members": true,
       "highalch": 600000,
       "lowalch": 400000,
@@ -5468,7 +5468,7 @@
     {
       "id": 24421,
       "name": "Inquisitor's plateskirt",
-      "examine": "The plateskirt of the turncloak Justiciar.",
+      "examine": "The plateskirt of the turncloak justiciar.",
       "members": true,
       "highalch": 450000,
       "lowalch": 300000,
@@ -5540,10 +5540,10 @@
       "name": "Blighted karambwan",
       "examine": "A nutritious octopus, now blighted so it can be eaten only in the Wilderness.",
       "members": true,
-      "highalch": 30,
-      "lowalch": 20,
+      "highalch": 36,
+      "lowalch": 24,
       "limit": 10000,
-      "value": 50
+      "value": 60
     },
     {
       "id": 24598,
@@ -5578,7 +5578,7 @@
     {
       "id": 25524,
       "name": "Jar of Smoke",
-      "examine": "Don't breath in.",
+      "examine": "Don't breathe in.",
       "members": true,
       "highalch": 1,
       "lowalch": 1,
@@ -6522,7 +6522,7 @@
       "members": true,
       "highalch": 102000,
       "lowalch": 68000,
-      "limit": null,
+      "limit": 4500,
       "value": 170000
     },
     {

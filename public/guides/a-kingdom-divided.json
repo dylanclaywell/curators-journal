@@ -1,6 +1,6 @@
 {
  "id": "a-kingdom-divided",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/A_Kingdom_Divided%2FQuick_guide",
  "sections": [
   {
@@ -70,7 +70,7 @@
      "text": "Pickpocket Istoria for a Bluish key."
     },
     {
-     "text": "Search the pink case in the south-east corner of the room to retrieve Rose's diary."
+     "text": "Search the pink display case in the south-east corner of the room to retrieve Rose's diary."
     },
     {
      "text": "Go back and speak to Martin Holt again with Rose's Diary. A note will fall out of the diary."
@@ -157,7 +157,7 @@
    "title": "The Mysterious Mage",
    "notes": [
     "Needed: Combat equipment melee or ranged (as Xamphur has high melee defence, ranged is the preferred method)",
-    "Recommended: Xeric's talisman or access to one, anti-poison, Kharedst's memoirs, use of fairy rings, Arceuus Library Teleport, pickaxe, Facemask"
+    "Recommended: Food and potions, Xeric's talisman or access to one, anti-poison, Kharedst's memoirs, use of fairy rings, Arceuus Library Teleport"
    ],
    "steps": [
     {
@@ -214,7 +214,7 @@
      "text": "After the cut-scene, go and talk with:"
     },
     {
-     "text": "Lord Trobin Arceuus - of the Tower of Magic, west of the Arceuus Library (Kharedst's memoirs - Arceuus or Arceuus Library Teleport).",
+     "text": "Lord Trobin Arceuus - of the Tower of Magic, west of the Arceuus Library (Kharedst's memoirs - A Dark Disposition (Arceuus) or Arceuus Library Teleport).",
      "depth": 1
     },
     {
@@ -222,7 +222,7 @@
      "depth": 1
     },
     {
-     "text": "Lady Vulcana Lovakengj - South-western Lovakengj, in the Lovakengj Assembly at The Forsaken Tower quest icon (Kharedst's memoirs - Lovakengj or Xeric's talisman - 3. Xeric's Inferno)",
+     "text": "Lady Vulcana Lovakengj - South-western Lovakengj, in the Lovakengj Assembly at The Forsaken Tower quest icon (Kharedst's memoirs - Jewellery of Jubilation (Lovakengj) or Xeric's talisman - 3. Xeric's Inferno)",
      "depth": 1
     },
     {
@@ -230,11 +230,11 @@
      "depth": 2
     },
     {
-     "text": "Lady Shauna Piscarilius - In The Warrens under Port Piscarilius (Kharedst's memoirs - Piscarilius)",
+     "text": "Lady Shauna Piscarilius - In The Warrens under Port Piscarilius (Kharedst's memoirs - The Fisher's Flute (Piscarilius))",
      "depth": 1
     },
     {
-     "text": "Lord Shiro Shayzien - of the War Tent in the Shayzien Encampment, by the northern bank icon (Kharedst's memoirs - Shayzien)",
+     "text": "Lord Shiro Shayzien - of the War Tent in the Shayzien Encampment, by the northern bank icon (Kharedst's memoirs - History and Hearsay (Shayzien))",
      "depth": 1
     },
     {
@@ -277,7 +277,7 @@
      "text": "A level 91 Barbarian Warlord will attack you. Kill him, and then talk to Phileas Rimor."
     },
     {
-     "text": "Go to the prison just outside the Shayzien wall, west of the Graveyard of Heroes, and go down the staircase. (Kharedst's memoirs - Shayzien, then west down into a dungeon icon on the map)"
+     "text": "Go to the prison just outside the Shayzien wall, west of the Graveyard of Heroes, and go down the staircase. (Kharedst's memoirs - History and Hearsay (Shayzien), then west down into a dungeon icon on the map)"
     },
     {
      "text": "Talk to Martin Holt."

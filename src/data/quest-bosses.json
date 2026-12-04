@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-21",
+  "generatedAt": "2026-12-04",
   "byQuest": {
     "a-kingdom-divided": [
       {
@@ -105,6 +105,12 @@
       {
         "id": "slagilith",
         "name": "Slagilith"
+      }
+    ],
+    "rag-and-bone-man-iii": [
+      {
+        "id": "tolna",
+        "name": "Tolna"
       }
     ],
     "sins-of-the-father": [

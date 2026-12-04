@@ -1,0 +1,165 @@
+{
+ "id": "a-new-leaf",
+ "generatedAt": "2026-12-04",
+ "sourceUrl": "https://oldschool.runescape.wiki/w/A_New_Leaf%2FQuick_guide",
+ "sections": [
+  {
+   "title": "Starting out",
+   "notes": [],
+   "steps": [
+    {
+     "text": "Pick and eat a cabbage from the Hosidus cabbage patch next to the farming patch to receive a Communication cabbage."
+    }
+   ]
+  },
+  {
+   "title": "The Brass(ican) tacks",
+   "notes": [
+    "Needed: Rake, spade, seed dibber, 4 bowls (obtainable from crates), a vial of water, compost, six free inventory slots. All other items will be given (assuming you can hold them)."
+   ],
+   "steps": [
+    {
+     "text": "East of the Farming Guild, speak with Dishop Dennis.",
+     "chat": [
+      "1. How can I help the Church of Brassica?"
+     ]
+    },
+    {
+     "text": "Speak to him about stew.",
+     "depth": 1,
+     "chat": [
+      "1. Can we talk about making and distributing stew?"
+     ]
+    },
+    {
+     "text": "Speak to him about Brassica Prime.",
+     "depth": 1,
+     "chat": [
+      "2. Can we talk about communicating with Brassica Prime?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The stew",
+   "depth": 1,
+   "notes": [],
+   "steps": [
+    {
+     "text": "Plant the potato, rosemary, and cabbage then use the Prayer to Brassica to fully grow the crops. Dennis suggests the patches in the farming guild."
+    },
+    {
+     "text": "Harvest one potato, one rosemary, and three cabbage."
+    },
+    {
+     "text": "Bring the perfect potato, perfect rosemary, and perfect cabbage back to the farm to the east of the Farming Guild and put them in the cooking pot in the fireplace."
+    },
+    {
+     "text": "Use four bowls on the cooking pot to get four perfect cabbage stew."
+    },
+    {
+     "text": "Give the perfect cabbage stew to the following people:"
+    },
+    {
+     "text": "Guildmaster Jane in the Farming Guild.",
+     "depth": 1
+    },
+    {
+     "text": "Konar quo Maten atop Mount Karuulm.",
+     "depth": 1
+    },
+    {
+     "text": "Sergeant near the guild entrance OR in the farm south of the guild.",
+     "depth": 1
+    },
+    {
+     "text": "Mary in the farm south of the guild.",
+     "depth": 1
+    },
+    {
+     "text": "Talk to Dishop Dennis.",
+     "chat": [
+      "1. Can we talk about making and distributing stew?",
+      "1. Can we talk about communicating with Brassica Prime?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The potion",
+   "depth": 1,
+   "notes": [],
+   "steps": [
+    {
+     "text": "Speak with Allanna in the Farming Guild. (Need to have completed 1 Farming contract to receive the book)",
+     "chat": [
+      "2. I'm told you might have a book on brewing potions from cabbages?"
+     ]
+    },
+    {
+     "text": "Read the book."
+    },
+    {
+     "text": "Return and speak to Dishop Dennis.",
+     "chat": [
+      "1. Can we discuss the tasks you have given me?",
+      "1. Can we talk about communicating with Brassica Prime?"
+     ]
+    },
+    {
+     "text": "USE the cabbage on the vial of water to create cabbage water then use the blessed compost on the cabbage water to create brassican sentience potion."
+    },
+    {
+     "text": "Talk to Dishop Dennis."
+    }
+   ]
+  },
+  {
+   "title": "Brussel scouts",
+   "notes": [],
+   "steps": [
+    {
+     "text": "Plant sprout spies at the following ranges:"
+    },
+    {
+     "text": "Hosidius mess",
+     "depth": 1
+    },
+    {
+     "text": "Port Phasmatys",
+     "depth": 1
+    },
+    {
+     "text": "Falador Castle",
+     "depth": 1
+    },
+    {
+     "text": "Gnome Restaurant",
+     "depth": 1
+    },
+    {
+     "text": "Kebab shop north of Al Kharid bank",
+     "depth": 1
+    }
+   ]
+  },
+  {
+   "title": "Levelling the field",
+   "notes": [],
+   "steps": [
+    {
+     "text": "Speak to Dishop Dennis.",
+     "chat": [
+      "1. Can we discuss the tasks you have given me?",
+      "1. Can we talk about sprout spies?",
+      "1. Is there anything else you need help with?",
+      "1. I can do that. Let's get to it"
+     ]
+    },
+    {
+     "text": "Kill all the chefs and farmers."
+    }
+   ]
+  }
+ ]
+}

@@ -2,7 +2,12 @@
  "id": "flambeed",
  "name": "Flambeed",
  "wikiUrl": "https://oldschool.runescape.wiki/w/Flambeed",
- "overview": [],
+ "overview": [
+  "Flambeed is weak to Magic, particularly water spells. He attacks using a fairly strong melee attack and close-range Magic. He will unequip the player's weapon when in melee distance if ice gloves are not worn. Flambeed is fairly weak to crush weapons.",
+  "A popular way to defeat him is to use Magic while maintaining distance, which will prevent him from attacking the player. This can be kiting him, since the arena is large and the player can run between casts. Alternatively, the use of binding spells such as Snare/Entangle or ice spells are also effective. If melee is used, ice gloves must be worn and a strong crush weapon such as a dragon mace or Zamorakian hasta are recommended.",
+  "It's rare but possible for him to spawn inside one of the portals. If this happens, he will be unable to move and players can safely attack him from a distance.",
+  "Note: The player cannot use Prayer in this boss fight or any other Recipe for Disaster boss fight."
+ ],
  "tables": [
   {
    "section": "Drops",

@@ -1,6 +1,6 @@
 {
  "id": "rag-and-bone-man-i",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/Rag_and_Bone_Man_I%2FQuick_guide",
  "sections": [
   {
@@ -116,29 +116,7 @@
      "text": "Use all of the bones with your pots of vinegar to get 8 bones in vinegar."
     },
     {
-     "text": "Withdraw a tinderbox and either 8 logs or an axe"
-    },
-    {
-     "text": "With the logs in your inventory, return to the Odd Old Man"
-    },
-    {
-     "text": "For each bone in vinegar do:"
-    },
-    {
-     "text": "Place a set of logs on the pot-boiler next to the old man.",
-     "depth": 1
-    },
-    {
-     "text": "Use a bone in vinegar with the pot-boiler.",
-     "depth": 1
-    },
-    {
-     "text": "Light the set of logs with your tinderbox.",
-     "depth": 1
-    },
-    {
-     "text": "Wait 12 seconds until the fire is consumed and remove the pot from the pot-boiler. (Alternatively, hop worlds after lighting the logs for them to be finished when you log back in)",
-     "depth": 1
+     "text": "Use one of the potted bones on a Fire. They will be cleaned one by one automatically."
     },
     {
      "text": "Talk to the Odd Old Man."

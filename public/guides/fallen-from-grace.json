@@ -1,6 +1,6 @@
 {
  "id": "fallen-from-grace",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/Fallen_From_Grace%2FQuick_guide",
  "sections": [
   {
@@ -40,7 +40,7 @@
      "text": "Kill the three mountain trolls nearest to Mortimer in the cavern. The area is multicombat, lower levelled players may consider praying Protect from Melee."
     },
     {
-     "text": "Speak to Mortimer again, then follow the path north until you see a golem. ( You may exit the cave, via the western exit from the north path, to mine the rocks to gain access to the agility shortcut for ease of access to the cathedral later)"
+     "text": "Speak to Mortimer again, then follow the path north until you see a golem. (You may exit the cave, via the western exit from the north path, to mine the rocks to the far east of the exit to gain access to the agility shortcut for ease of access to the cathedral later)"
     },
     {
      "text": "Investigate the golem, use the sunstone core you mined on the golem, then open the chest inside the room (combination: right, left, down, down)."
@@ -68,7 +68,10 @@
      "depth": 1
     },
     {
-     "text": "Search the body after defeating her and read the note, then return to Cormac."
+     "text": "Search the body after defeating her and read the note."
+    },
+    {
+     "text": "Exit the cathedral by searching the lock and solving it, then return to Cormac."
     },
     {
      "text": "Quest complete!"
