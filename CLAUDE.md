@@ -78,6 +78,11 @@ and `tsconfig.node.json` both include `src/lib` with no exclusions and would
 try to compile a colocated test as Worker source. Nothing in `test/` is
 covered by `npm run typecheck`.
 
+What the datasets contain is snapshotted by identity in
+`test/datasets.snapshot.test.ts`. After regenerating, read the changes and
+accept them with `npx vitest run test/datasets.snapshot.test.ts -u` — path
+first, or `-u` swallows it and updates every file.
+
 Five things worth knowing, since examples on the web predate them:
 
 - **`defineWorkersConfig` and the `/config` subpath are gone** as of 0.22,

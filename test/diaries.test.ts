@@ -404,8 +404,11 @@ describe('the committed dataset', () => {
     const qi = buildIndex(questData.quests as Quest[])
     const di = buildDiaryIndex(diaries.diaries as unknown as Diary[])
 
-    expect(di.all).toHaveLength(12)
-    expect(di.tierById.size).toBe(48)
+    // Floors, not counts: what exists is snapshotted elsewhere.
+    expect(di.all.length).toBeGreaterThanOrEqual(12)
+    const tierCount = di.all.reduce((n, d) => n + d.tiers.length, 0)
+    expect(tierCount).toBeGreaterThanOrEqual(48)
+    expect(di.tierById.size).toBe(tierCount)
 
     const taskIds = new Set<string>()
     let taskCount = 0
@@ -439,7 +442,7 @@ describe('the committed dataset', () => {
         questData.quests.map((q) => [q.id, 'done' as const]),
       ),
     }
-    expect(completableNow(di, maxed, qi, {})).toHaveLength(48)
+    expect(completableNow(di, maxed, qi, {})).toHaveLength(tierCount)
 
     const blocked = di.all
       .flatMap((d) => evaluateDiary(d, maxed, qi, {}))

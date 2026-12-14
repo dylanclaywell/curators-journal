@@ -222,13 +222,14 @@ describe('bossTotals', () => {
 })
 
 describe('the committed dataset', () => {
-  it('accounts for all 91 hiscore activities', () => {
-    // The tripwire the old hand-written list provided: 71 boss rows plus the
-    // 20 non-boss rows is the whole activities array. If Jagex adds one, this
-    // is where it shows up.
+  it('keeps boss rows and non-boss activities apart', () => {
+    // Which rows exist is snapshotted in datasets.snapshot.test.ts. The floor
+    // is so that accepting a snapshot cannot accept a gutted dataset.
+    const others = new Set<string>(OTHER_ACTIVITY_NAMES)
     const tracked = bosses.filter((b) => b.hiscoreName !== null)
-    expect(tracked).toHaveLength(71)
-    expect(tracked.length + OTHER_ACTIVITY_NAMES.length).toBe(91)
+    expect(tracked.length).toBeGreaterThan(60)
+    for (const b of tracked)
+      expect(others.has(b.hiscoreName!), b.id).toBe(false)
   })
 
   it('has unique ids', () => {
