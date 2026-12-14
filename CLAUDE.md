@@ -549,15 +549,16 @@ and writes nothing, which is what makes it safe to run locally. It drives all
 five generators from one `GENERATORS` list and stages `GENERATED_PATHS` —
 adding a generator means adding it to both, or the refresh PR carries a lock
 file claiming a change it doesn't contain. `GENERATED_PATHS` currently covers
-`src/data`, `public/guides` and `public/boss-detail`.
+`src/data`, `public/guides`, `public/boss-detail` and the dataset snapshot.
 
 Quick guides churn far harder than requirements do, so expect this PR to be
 mostly walkthrough prose. That does not make the tick worth more: the guides
 are the part a wiki vandal would reach first, and they're the part the player
 reads and acts on.
 
-On drift it regenerates, then runs typecheck and tests **inside the job**,
-because GitHub does not trigger workflows from events created by
+On drift it regenerates, accepts the new dataset snapshot (that one file only,
+so the PR shows what came and went), then runs typecheck and tests **inside the
+job**, because GitHub does not trigger workflows from events created by
 `GITHUB_TOKEN` — a PR opened by this job would otherwise sit with no checks
 unless we handed it a long-lived PAT.
 
