@@ -1,6 +1,6 @@
 {
  "id": "scrambled",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/Scrambled!%2FQuick_guide",
  "sections": [
   {
@@ -49,6 +49,14 @@
      "depth": 1
     },
     {
+     "text": "Search his workbench for 20 iron nails.",
+     "depth": 1
+    },
+    {
+     "text": "Pick up a saw at Arcuani's Archery Supplies just south of the blacksmith.",
+     "depth": 1
+    },
+    {
      "text": "Return to Acatzin. Take a bowl from the table before you leave.",
      "depth": 1
     },
@@ -93,14 +101,6 @@
     },
     {
      "text": "Return to the blacksmith; pick up the hammer if you dropped it.",
-     "depth": 1
-    },
-    {
-     "text": "Search his workbench for 20 iron nails.",
-     "depth": 1
-    },
-    {
-     "text": "Pick up a saw at Arcuani's Archery Supplies just south of the blacksmith.",
      "depth": 1
     },
     {

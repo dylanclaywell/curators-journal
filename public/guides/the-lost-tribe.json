@@ -1,6 +1,6 @@
 {
  "id": "the-lost-tribe",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/The_Lost_Tribe%2FQuick_guide",
  "sections": [
   {
@@ -46,14 +46,14 @@
      "text": "Father Aereck",
      "depth": 1,
      "chat": [
-      "4. Do you know what happened in the castle cellar?"
+      "1. Do you know what happened in the castle cellar?"
      ]
     },
     {
      "text": "Bob",
      "depth": 1,
      "chat": [
-      "1. Do you know what happened in the castle cellar?"
+      "2. Do you know what happened in the castle cellar?"
      ]
     },
     {

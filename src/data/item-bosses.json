@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-22",
+  "generatedAt": "2026-12-04",
   "byItem": {
     "2": [
       {
@@ -2069,7 +2069,7 @@
         "id": "zalcano",
         "name": "Zalcano",
         "rarity": "2/36",
-        "quantity": "3-31 (noted)"
+        "quantity": "1-31 (noted)"
       },
       {
         "id": "zulrah",
@@ -2328,6 +2328,12 @@
         "quantity": "1"
       },
       {
+        "id": "the-smorks",
+        "name": "The Smorks",
+        "rarity": "Always",
+        "quantity": "1"
+      },
+      {
         "id": "ulfric",
         "name": "Ulfric",
         "rarity": "Always",
@@ -2350,6 +2356,12 @@
       {
         "id": "artio",
         "name": "Artio",
+        "rarity": "Always",
+        "quantity": "1"
+      },
+      {
+        "id": "bork",
+        "name": "Bork",
         "rarity": "Always",
         "quantity": "1"
       },
@@ -3196,7 +3208,7 @@
         "id": "zalcano",
         "name": "Zalcano",
         "rarity": "1/36",
-        "quantity": "201-832"
+        "quantity": "201-1046"
       },
       {
         "id": "zulrah",
@@ -12902,6 +12914,12 @@
       {
         "id": "skotizo",
         "name": "Skotizo",
+        "rarity": "Always",
+        "quantity": "1"
+      },
+      {
+        "id": "xarth",
+        "name": "Xarth",
         "rarity": "Always",
         "quantity": "1"
       },

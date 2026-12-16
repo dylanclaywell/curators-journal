@@ -1,6 +1,6 @@
 {
  "id": "perilous-moons",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/Perilous_Moons%2FQuick_guide",
  "sections": [
   {
@@ -11,6 +11,10 @@
    "steps": [
     {
      "text": "Speak to Attala near the temple entrance at the southern base of Ralos' Rise to start the quest."
+    },
+    {
+     "text": "Optionally, build the Unbuilt Landing Site near the bridge, south-east of Attala.",
+     "depth": 1
     },
     {
      "text": "Climb the rocks to the north-east (requires 47 agility) or walk back up Ralos' Rise and kill the Sulphur Nagua at the south-east ledge."

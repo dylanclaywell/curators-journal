@@ -1,6 +1,6 @@
 {
  "id": "the-curse-of-arrav",
- "generatedAt": "2026-09-18",
+ "generatedAt": "2026-12-04",
  "sourceUrl": "https://oldschool.runescape.wiki/w/The_Curse_of_Arrav%2FQuick_guide",
  "sections": [
   {
@@ -113,7 +113,7 @@
      "text": "Enter your code key in order on the decoder strips in the interface that pops up."
     },
     {
-     "text": "Each strip will be associated with a number, 0-9, and will have an order, 1-4 on the left hand side of the strip. Use the up and down arrows to enter the number, using the right arrow to enter each number once picked.",
+     "text": "Each strip will be associated with a number, 0-9, and will have an order, 1-4 on the left hand side of the strip. Strip one enter the first letter, note down the number it shows on the left side. Continue with the other 3 letters and note down their numbers. Use the up and down arrows to enter the number, using the right arrow to enter each number once picked.",
      "depth": 1
     },
     {
@@ -123,7 +123,7 @@
      "text": "Attempt to take Arrav's heart to begin a cutscene, after which you'll fight him. Activate Protect from Melee to reduce his damage."
     },
     {
-     "text": "Every three attacks, Arrav will swing his axe in the direction he's facing, dealing up to 26 damage; move adjacent or behind him and resume attacking. You can also unequip your weapon and position yourself to face Arrav whilst being behind the axe; this results in you catching the axe and dealing additional damage.",
+     "text": "Every three attacks, Arrav will swing his axe in the direction he's facing, dealing up to 26 damage; move adjacent or behind him and resume attacking. You can also unequip your weapon and position yourself in-between the axe and Arrav while facing him; this results in you catching the axe and dealing additional damage.",
      "depth": 1
     },
     {
