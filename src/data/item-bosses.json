@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-22",
+  "generatedAt": "2026-12-31",
   "byItem": {
     "2": [
       {
@@ -2069,7 +2069,7 @@
         "id": "zalcano",
         "name": "Zalcano",
         "rarity": "2/36",
-        "quantity": "3-31 (noted)"
+        "quantity": "1-31 (noted)"
       },
       {
         "id": "zulrah",
@@ -2328,6 +2328,12 @@
         "quantity": "1"
       },
       {
+        "id": "the-smorks",
+        "name": "The Smorks",
+        "rarity": "Always",
+        "quantity": "1"
+      },
+      {
         "id": "ulfric",
         "name": "Ulfric",
         "rarity": "Always",
@@ -2350,6 +2356,12 @@
       {
         "id": "artio",
         "name": "Artio",
+        "rarity": "Always",
+        "quantity": "1"
+      },
+      {
+        "id": "bork",
+        "name": "Bork",
         "rarity": "Always",
         "quantity": "1"
       },
@@ -3196,7 +3208,7 @@
         "id": "zalcano",
         "name": "Zalcano",
         "rarity": "1/36",
-        "quantity": "201-832"
+        "quantity": "201-1046"
       },
       {
         "id": "zulrah",
@@ -12906,6 +12918,12 @@
         "quantity": "1"
       },
       {
+        "id": "xarth",
+        "name": "Xarth",
+        "rarity": "Always",
+        "quantity": "1"
+      },
+      {
         "id": "zalcano",
         "name": "Zalcano",
         "rarity": "Always",
@@ -12953,25 +12971,57 @@
         "id": "duke-sucellus",
         "name": "Duke Sucellus",
         "rarity": "1/2160",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "duke-sucellus",
+        "name": "Duke Sucellus",
+        "rarity": "3/2160",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-leviathan",
         "name": "The Leviathan",
         "rarity": "1/2304",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-leviathan",
+        "name": "The Leviathan",
+        "rarity": "3/2304",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-whisperer",
         "name": "The Whisperer",
         "rarity": "1/1536",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-whisperer",
+        "name": "The Whisperer",
+        "rarity": "3/1536",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "vardorvis",
         "name": "Vardorvis",
         "rarity": "1/3264",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "vardorvis",
+        "name": "Vardorvis",
+        "rarity": "3/3264",
+        "quantity": "1",
+        "version": "Awakened"
       }
     ],
     "26243": [
@@ -12979,25 +13029,57 @@
         "id": "duke-sucellus",
         "name": "Duke Sucellus",
         "rarity": "1/2160",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "duke-sucellus",
+        "name": "Duke Sucellus",
+        "rarity": "3/2160",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-leviathan",
         "name": "The Leviathan",
         "rarity": "1/2304",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-leviathan",
+        "name": "The Leviathan",
+        "rarity": "3/2304",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-whisperer",
         "name": "The Whisperer",
         "rarity": "1/1536",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-whisperer",
+        "name": "The Whisperer",
+        "rarity": "3/1536",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "vardorvis",
         "name": "Vardorvis",
         "rarity": "1/3264",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "vardorvis",
+        "name": "Vardorvis",
+        "rarity": "3/3264",
+        "quantity": "1",
+        "version": "Awakened"
       }
     ],
     "26245": [
@@ -13005,25 +13087,57 @@
         "id": "duke-sucellus",
         "name": "Duke Sucellus",
         "rarity": "1/2160",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "duke-sucellus",
+        "name": "Duke Sucellus",
+        "rarity": "3/2160",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-leviathan",
         "name": "The Leviathan",
         "rarity": "1/2304",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-leviathan",
+        "name": "The Leviathan",
+        "rarity": "3/2304",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-whisperer",
         "name": "The Whisperer",
         "rarity": "1/1536",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-whisperer",
+        "name": "The Whisperer",
+        "rarity": "3/1536",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "vardorvis",
         "name": "Vardorvis",
         "rarity": "1/3264",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "vardorvis",
+        "name": "Vardorvis",
+        "rarity": "3/3264",
+        "quantity": "1",
+        "version": "Awakened"
       }
     ],
     "26342": [
@@ -13224,25 +13338,57 @@
         "id": "duke-sucellus",
         "name": "Duke Sucellus",
         "rarity": "3/720",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "duke-sucellus",
+        "name": "Duke Sucellus",
+        "rarity": "9/720",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-leviathan",
         "name": "The Leviathan",
         "rarity": "3/768",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-leviathan",
+        "name": "The Leviathan",
+        "rarity": "9/768",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "the-whisperer",
         "name": "The Whisperer",
         "rarity": "3/512",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "the-whisperer",
+        "name": "The Whisperer",
+        "rarity": "9/512",
+        "quantity": "1",
+        "version": "Awakened"
       },
       {
         "id": "vardorvis",
         "name": "Vardorvis",
         "rarity": "3/1088",
-        "quantity": "1"
+        "quantity": "1",
+        "version": "Normal"
+      },
+      {
+        "id": "vardorvis",
+        "name": "Vardorvis",
+        "rarity": "9/1088",
+        "quantity": "1",
+        "version": "Awakened"
       }
     ],
     "28334": [

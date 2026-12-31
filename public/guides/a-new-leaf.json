@@ -1,0 +1,214 @@
+{
+ "id": "a-new-leaf",
+ "generatedAt": "2026-12-31",
+ "sourceUrl": "https://oldschool.runescape.wiki/w/A_New_Leaf%2FQuick_guide",
+ "sections": [
+  {
+   "title": "Starting out",
+   "notes": [],
+   "steps": [
+    {
+     "text": "Pick and eat a cabbage from the Hosidus cabbage patch next to the farming patch to receive a Communication cabbage."
+    }
+   ]
+  },
+  {
+   "title": "The Brass(ican) tacks",
+   "notes": [
+    "Needed: Rake, spade, seed dibber, 4 bowls (obtainable from crates), a vial of water, compost, six free inventory slots. All other items will be given (assuming you can hold them)."
+   ],
+   "steps": [
+    {
+     "text": "Travel to the east of the Farming Guild and speak with Dishop Dennis."
+    },
+    {
+     "text": "Speak with him about the church.",
+     "depth": 1,
+     "chat": [
+      "1. How can I help the Church of Brassica?"
+     ]
+    },
+    {
+     "text": "Speak to him about stew.",
+     "depth": 1,
+     "chat": [
+      "1. Can we talk about making and distributing stew?"
+     ]
+    },
+    {
+     "text": "Speak to him about Brassica Prime.",
+     "depth": 1,
+     "chat": [
+      "2. Can we talk about communicating with Brassica Prime?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The stew",
+   "depth": 1,
+   "notes": [],
+   "steps": [
+    {
+     "text": "Plant the potato, rosemary, and cabbage then use the Prayer to Brassica to fully grow the crops. Dennis suggests the patches in the farming guild."
+    },
+    {
+     "text": "Harvest one potato, one rosemary, and three cabbage."
+    },
+    {
+     "text": "Bring the perfect potato, perfect rosemary, and perfect cabbage back to the farm to the east of the Farming Guild and put them in the cooking pot in the fireplace."
+    },
+    {
+     "text": "Use four bowls, you can collect bowls from the crate in the room, on the cooking pot to get four perfect cabbage stew, then talk to Dishop about who to give them to."
+    },
+    {
+     "text": "Give the perfect cabbage stew to the following people in any order:"
+    },
+    {
+     "text": "Guildmaster Jane in the Farming Guild.",
+     "depth": 1
+    },
+    {
+     "text": "Konar quo Maten atop Mount Karuulm.",
+     "depth": 1
+    },
+    {
+     "text": "Sergeant near the guild entrance OR in the farm south of the guild.",
+     "depth": 1
+    },
+    {
+     "text": "Mary in the farm south of the guild.",
+     "depth": 1
+    },
+    {
+     "text": "Bring cabbage back to Dishop Dennis and talk:"
+    },
+    {
+     "text": "Talk about making and distributing stew",
+     "depth": 1,
+     "chat": [
+      "1. Can we talk about making and distributing stew?"
+     ]
+    },
+    {
+     "text": "Talk about communicating with Brassica Prime",
+     "depth": 1,
+     "chat": [
+      "1. Can we talk about communicating with Brassica Prime?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The potion",
+   "depth": 1,
+   "notes": [],
+   "steps": [
+    {
+     "text": "Speak with Allanna in the Farming Guild, but you will need to have completed 1 Farming contract from Guildmaster Jane to receive the book)."
+    },
+    {
+     "text": "Speak with her about brewing potions",
+     "depth": 1,
+     "chat": [
+      "2. I'm told you might have a book on brewing potions from cabbages?"
+     ]
+    },
+    {
+     "text": "Read the cabbage potion book."
+    },
+    {
+     "text": "Grab 1 compost and return to speak to Dishop Dennis."
+    },
+    {
+     "text": "Chat with him about communicating with Brassica Prime",
+     "depth": 1,
+     "chat": [
+      "1. Can we discuss the tasks you have given me?",
+      "1. Can we talk about communicating with Brassica Prime?"
+     ]
+    },
+    {
+     "text": "USE the cabbage on the vial of water to create Cabbage water then use the Blessed compost on the cabbage water to create Brassican sentience potion."
+    },
+    {
+     "text": "Talk to Dishop Dennis."
+    }
+   ]
+  },
+  {
+   "title": "Brussel scouts",
+   "notes": [],
+   "steps": [
+    {
+     "text": "Plant the five sprout spies at the following ranges:"
+    },
+    {
+     "text": "Clay oven in the Mess Hall south of Kourend Castle.",
+     "depth": 1
+    },
+    {
+     "text": "Range in the Sarah's house in southern Port Phasmatys.",
+     "depth": 1
+    },
+    {
+     "text": "Range in the White Knights' Castle in Falador.",
+     "depth": 1
+    },
+    {
+     "text": "Range in the Kebab shop just north of the Al Kharid bank.",
+     "depth": 1
+    },
+    {
+     "text": "Range in Gnome Restaurant areas on the of the Gnome Stronghold.",
+     "depth": 1
+    }
+   ]
+  },
+  {
+   "title": "Levelling the field",
+   "notes": [
+    "Recommended: Weapons and armour to kill 5 mid level melee enemies in a multi combat instance."
+   ],
+   "steps": [
+    {
+     "text": "Speak to Dishop Dennis."
+    },
+    {
+     "text": "Speak with him about the task.",
+     "depth": 1,
+     "chat": [
+      "1. Can we discuss the tasks you have given me?"
+     ]
+    },
+    {
+     "text": "Speak with him about the sprouts",
+     "depth": 1,
+     "chat": [
+      "1. Can we talk about sprout spies?"
+     ]
+    },
+    {
+     "text": "Speak with him about other help",
+     "depth": 1,
+     "chat": [
+      "1. Is there anything else you need help with?"
+     ]
+    },
+    {
+     "text": "Speak with him about you beign ready to fight",
+     "depth": 1,
+     "chat": [
+      "1. I can do that. Let's get to it"
+     ]
+    },
+    {
+     "text": "Kill all the chefs and farmers Protect from Melee will negate all damage."
+    },
+    {
+     "text": "Talk to Dishop Dennis again to finish the quest."
+    }
+   ]
+  }
+ ]
+}
