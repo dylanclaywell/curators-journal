@@ -209,6 +209,12 @@
      "quantity": "1",
      "rarity": "1/5012.5",
      "rolls": null
+    },
+    {
+     "name": "Aviansie wing",
+     "quantity": "1",
+     "rarity": "Always",
+     "rolls": null
     }
    ]
   }

@@ -3,10 +3,10 @@
  "name": "Scorpia",
  "wikiUrl": "https://oldschool.runescape.wiki/w/Scorpia",
  "overview": [
-  "The Scorpion Pit and the surrounding area is a multi-combat area in level 50+ Wilderness, so player killers may attack you at any time while fighting the boss.",
-  "The pit is filled with many Scorpia's offspring, which use weak but accurate ranged attacks. Scorpia herself uses melee attacks which, whether successful or not, drain the player's prayer points by 2 if they have the Protect from Melee prayer active. Both Scorpia and her offspring are capable of inflicting poison, starting at 20 and 6 damage, respectively.",
-  "Once Scorpia falls below 50% health, the next attack against her, whether successful or not, will cause her to summon two Scorpia's guardians. These guardians will rapidly heal her when within 3 tiles of her.",
-  "Scorpia is weak to Magic attacks due to her low Magic offensive stats. An effective strategy is to fight her at range by freezing her, either killing the guardians once they spawn, or freezing them while luring Scorpia out of their healing range."
+  "The scorpion pit and her cave beneath it is a multicombat area in level 50+ Wilderness. Player-killers can attack at any time while traveling to and fighting with the boss. The cave is also filled with many Scorpia's offspring, which use weak but accurate ranged attacks, meaning that players praying against Scorpia will take consistent Ranged damage.",
+  "Scorpia only uses melee attacks. Whether successful or not each attack will drain the player's Prayer points by 2 if they have Protect from Melee active. Additionally, both Scorpia and her offspring are capable of inflicting poison, starting at 20 and 6 damage respectively.",
+  "Once Scorpia falls below 50% health, the next attack against her, whether successful or not, will cause her to summon two Scorpia's guardians. These guardians will rapidly heal her when within 3 tiles of her, and must either be frozen or killed to avoid healing her to full health. The guardians will despawn if they are unable to reach Scorpia for 15 seconds.",
+  "Scorpia is weak to Magic attacks. An effective strategy is to fight her at range by freezing her, then either killing the guardians once they spawn, or freezing them while luring Scorpia out of their healing range. Using this strategy, players can pray Ranged while staying out of melee distance, taking minimal damage."
  ],
  "tables": [
   {

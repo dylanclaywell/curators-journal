@@ -1,0 +1,20 @@
+{
+ "id": "xarth",
+ "name": "Xarth",
+ "wikiUrl": "https://oldschool.runescape.wiki/w/Xarth",
+ "overview": [],
+ "tables": [
+  {
+   "section": "100%",
+   "version": null,
+   "drops": [
+    {
+     "name": "Infernal ashes",
+     "quantity": "1",
+     "rarity": "Always",
+     "rolls": null
+    }
+   ]
+  }
+ ]
+}
